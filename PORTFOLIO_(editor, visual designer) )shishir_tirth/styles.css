@@ -3077,3 +3077,8 @@ nav,nav.scrolled{background:transparent !important;border-bottom:0 !important;bo
 .gdt.edt .sec-title em{color:#777;}
 .gdt.edt .gdt-p{color:#555;}
 .gdt.edt .gdt-flyers img{box-shadow:0 10px 28px rgba(0,0,0,.28);border-color:rgba(0,0,0,.12);}
+
+.gdt.edt .edt-sub{font-family:var(--fs);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#777;margin-top:.5rem;}
+.gdt.edt .gdt-cta{display:block;color:#111;}
+.edt-btn{display:inline-block;margin-top:.9rem;padding:.5rem 1rem;background:#2563eb;color:#fff;font-family:var(--fs);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;cursor:none;transition:background .25s,transform .25s;}
+.edt-btn:hover{background:#1d4ed8;transform:translateY(-2px);}
