@@ -320,3 +320,11 @@
   .sa-progress{display:none;}
   .sa-drift{transform:none;}
 }
+
+/* ===== Graphic Design teaser: mobile ===== */
+@media screen and (max-width: 600px) {
+  .gdt-sec { padding: 0 1rem 2rem; }
+  .gdt { flex-direction: column; text-align: center; gap: 1.2rem; padding: 1.4rem 1rem; }
+  .gdt-flyers { flex: none; width: 190px; height: 190px; }
+  .gdt-p { margin-left: auto; margin-right: auto; }
+}

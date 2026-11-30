@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Shishir Tirth — Visual Designer &amp; Video Editor</title>
-<meta name="description" content="Shishir Tirth is a visual designer and video editor from Kolhapur, India. Brand identities, posters, reels, cinematic edits and colour grading."/>
+<title>Shishir Tirth — Visual Designer &amp; Editor</title>
+<meta name="description" content="Shishir Tirth is a visual designer and editor from Kolhapur, India. Brand identities, posters, reels, cinematic edits and colour grading."/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="mediaqueries.css" />
@@ -69,18 +69,27 @@ function pfTry(img){var i=+img.dataset.try;
     </div>
   </div>
 
-  <!-- HERO DETAIL ROW -->
-  <div class="hero-detail-bar">
-    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Visual Design</strong> · Branding · Typography · Layout</div></div>
-    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Video Editing</strong> · Reels · YouTube · Cinematic Cuts</div></div>
-    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Colour</strong> · Grading · Retouching · Compositing</div></div>
-    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Content</strong> · Thumbnails · Carousels · Social</div></div>
+  <!-- GRAPHIC DESIGN TEASER (flyer preview -> opens Graphic Design page) -->
+  <div class="sec gdt-sec">
+    <a href="#" class="gdt revel" onclick="return go('graphics')" aria-label="Open Graphic Design page">
+      <div class="gdt-flyers" aria-hidden="true">
+        <img src="IMAGEs/gd%20(7).png" alt="" loading="lazy">
+        <img src="IMAGEs/gd%20(13).png" alt="" loading="lazy">
+        <img src="IMAGEs/gd%20(16).png" alt="" loading="lazy">
+      </div>
+      <div class="gdt-text">
+        <div class="sec-label">Visual side</div>
+        <h2 class="sec-title">Graphic <em>Design</em></h2>
+        <p class="gdt-p">Posters, brand identities and social visuals &mdash; a peek at the latest work.</p>
+        <span class="gdt-cta">View all designs <b>&rarr;</b></span>
+      </div>
+    </a>
   </div>
 
   <!-- TICKER -->
   <div class="ticker-wrap">
     <div class="ticker">
-      <span class="ticker-item">Visual Design <span>✦</span></span><span class="ticker-item">Video Editing <span>✦</span></span><span class="ticker-item">Colour Grading <span>✦</span></span><span class="ticker-item">Brand Identity <span>✦</span></span><span class="ticker-item">Reels <span>✦</span></span><span class="ticker-item">Photography <span>✦</span></span><span class="ticker-item">Typography <span>✦</span></span><span class="ticker-item">Posters <span>✦</span></span><span class="ticker-item">Visual Design <span>✦</span></span><span class="ticker-item">Video Editing <span>✦</span></span><span class="ticker-item">Colour Grading <span>✦</span></span><span class="ticker-item">Brand Identity <span>✦</span></span><span class="ticker-item">Reels <span>✦</span></span><span class="ticker-item">Photography <span>✦</span></span><span class="ticker-item">Typography <span>✦</span></span><span class="ticker-item">Posters <span>✦</span></span>
+      <span class="ticker-item">Visual Design <span>✦</span></span><span class="ticker-item">Editing <span>✦</span></span><span class="ticker-item">Colour Grading <span>✦</span></span><span class="ticker-item">Brand Identity <span>✦</span></span><span class="ticker-item">Reels <span>✦</span></span><span class="ticker-item">Photography <span>✦</span></span><span class="ticker-item">Typography <span>✦</span></span><span class="ticker-item">Posters <span>✦</span></span><span class="ticker-item">Visual Design <span>✦</span></span><span class="ticker-item">Editing <span>✦</span></span><span class="ticker-item">Colour Grading <span>✦</span></span><span class="ticker-item">Brand Identity <span>✦</span></span><span class="ticker-item">Reels <span>✦</span></span><span class="ticker-item">Photography <span>✦</span></span><span class="ticker-item">Typography <span>✦</span></span><span class="ticker-item">Posters <span>✦</span></span>
     </div>
   </div>
 
@@ -97,7 +106,7 @@ function pfTry(img){var i=+img.dataset.try;
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Shishir Tirth</h1>
-        <p class="section__text__p2">Visual Designer &amp; Video Editor</p>
+        <p class="section__text__p2">Visual Designer &amp; Editor</p>
         <div class="btn-container">
           <button onclick="go('graphics')" class="btn btn-color-1">Visual Designer</button>
           <button onclick="goToEdits()" class="btn btn-color-2">Editor</button>
@@ -110,7 +119,7 @@ function pfTry(img){var i=+img.dataset.try;
         <div class="spacer"></div>
 <div class="text-container">
   <p class="about-body-text">
-    <b style="color: white;">I'm a Visual Designer and Video Editor who loves telling stories with frames, colour and type. I craft brand identities, posters and social visuals with intention, then cut reels, vlogs and cinematic edits that carry the same look and feel.
+    <b style="color: white;">I'm a Visual Designer and Editor who loves telling stories with frames, colour and type. I craft brand identities, posters and social visuals with intention, then cut reels, vlogs and cinematic edits that carry the same look and feel.
 
 Whether it's a logo, a launch reel or a full set of social content, I bring design, motion and colour together in every piece. One story at a time.
     </b></p>
@@ -147,6 +156,14 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
 
     <!----------------------------------------------------END----------------------------------------------------- -->
 
+  <!-- HERO DETAIL ROW -->
+  <div class="hero-detail-bar">
+    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Visual Design</strong> · Branding · Typography · Layout</div></div>
+    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Editing</strong> · Reels · YouTube · Cinematic Cuts</div></div>
+    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Colour</strong> · Grading · Retouching · Compositing</div></div>
+    <div class="hd-item"><div class="hd-dot"></div><div class="hd-text"><strong>Content</strong> · Thumbnails · Carousels · Social</div></div>
+  </div>
+
   <!-- FEATURED WORK -->
   <div class="sec">
     <div class="sec-hd revel">
@@ -164,7 +181,7 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
   <!-- SERVICES -->
   <div class="svc-grid revel">
     <div class="svc-card"><div class="svc-num">01</div><div class="svc-name">Visual Design</div><div class="svc-desc">Brand identities, logos, posters and layouts — authentic visual design for brands that want to stand out.</div></div>
-    <div class="svc-card"><div class="svc-num">02</div><div class="svc-name">Video Editing</div><div class="svc-desc">Reels, vlogs and cinematic cuts with tight pacing, clean sound and a story that holds attention.</div></div>
+    <div class="svc-card"><div class="svc-num">02</div><div class="svc-name">Editing</div><div class="svc-desc">Reels, vlogs and cinematic cuts with tight pacing, clean sound and a story that holds attention.</div></div>
     <div class="svc-card"><div class="svc-num">03</div><div class="svc-name">Colour &amp; Photo</div><div class="svc-desc">Colour grading, retouching and compositing that give footage and photographs a consistent, intentional look.</div></div>
     <div class="svc-card"><div class="svc-num">04</div><div class="svc-name">Content Creation</div><div class="svc-desc">Instagram Reels, YouTube thumbnails and carousels designed to stop the scroll and grow audiences.</div></div>
   </div>
@@ -197,8 +214,8 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
     </div>
     <div class="about-text-side revel">
       <div class="about-eyebrow">Hello, I'm Shishir</div>
-      <h2 class="about-h2">Visual Designer<br/><em>&amp; Video Editor</em></h2>
-      <p class="about-p">I'm Shishir Tirth, a visual designer and video editor who likes turning ideas into frames people remember. I build brand visuals, cut reels and vlogs, and grade footage so every project feels like it belongs together.</p>
+      <h2 class="about-h2">Visual Designer<br/><em>&amp; Editor</em></h2>
+      <p class="about-p">I'm Shishir Tirth, a visual designer and editor who likes turning ideas into frames people remember. I build brand visuals, cut reels and vlogs, and grade footage so every project feels like it belongs together.</p>
       <p class="about-p">From logos and posters to cinematic edits and colour work, every project carries the same intention: clarity, craft and a sense of purpose.</p>
       <div class="about-pull"><p>"Design is how it looks. Editing is how it feels. I like owning both."</p></div>
       <a href="#" class="btn btn-fill" onclick="go('contact')">Let's Create</a>
@@ -209,7 +226,7 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
     <div class="sec-hd revel"><div><div class="sec-label">Expertise</div><h2 class="sec-title">Skills & <em>Craft</em></h2></div></div>
     <div class="skills-g revel">
       <div class="skill-c" data-n="01"><div class="skill-c-title">Visual Design</div><div class="skill-c-desc">Brand identity, logo design, typography and layout — Photoshop, Illustrator &amp; Figma.</div><div class="skill-bar"><div class="skill-bar-fill" style="width:92%"></div></div></div>
-      <div class="skill-c" data-n="02"><div class="skill-c-title">Video Editing</div><div class="skill-c-desc">Reels, vlogs and cinematic cuts — Premiere Pro &amp; DaVinci Resolve.</div><div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div></div>
+      <div class="skill-c" data-n="02"><div class="skill-c-title">Editing</div><div class="skill-c-desc">Reels, vlogs and cinematic cuts — Premiere Pro &amp; DaVinci Resolve.</div><div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div></div>
       <div class="skill-c" data-n="03"><div class="skill-c-title">Colour Grading</div><div class="skill-c-desc">Mood-driven grades and consistent looks across footage and stills.</div><div class="skill-bar"><div class="skill-bar-fill" style="width:88%"></div></div></div>
       <div class="skill-c" data-n="04"><div class="skill-c-title">Photo Editing</div><div class="skill-c-desc">Lightroom retouching, compositing and clean-up for portraits and landscapes.</div><div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div></div>
       <div class="skill-c" data-n="05"><div class="skill-c-title">Brand Identity</div><div class="skill-c-desc">Logo marks, colour palettes and type systems for small businesses and personal brands.</div><div class="skill-bar"><div class="skill-bar-fill" style="width:93%"></div></div></div>
@@ -222,7 +239,7 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
     <div class="tl-list revel">
       <div class="tl-card"><div class="tl-year">2022</div><div class="tl-event">Started designing</div><div class="tl-desc">Began learning design and visual storytelling, from layout and typography to colour and composition.</div></div>
       <div class="tl-card"><div class="tl-year">2023</div><div class="tl-event">Moved into branding</div><div class="tl-desc">Brand identities, posters and social visuals for small businesses and personal brands.</div></div>
-      <div class="tl-card"><div class="tl-year">2024</div><div class="tl-event">Picked up video editing</div><div class="tl-desc">Reels, vlogs and colour grading, bringing the same design eye to moving images.</div></div>
+      <div class="tl-card"><div class="tl-year">2024</div><div class="tl-event">Picked up editing</div><div class="tl-desc">Reels, vlogs and colour grading, bringing the same design eye to moving images.</div></div>
       <div class="tl-card"><div class="tl-year">2025–Now</div><div class="tl-event">Design + editing</div><div class="tl-desc">Designing and editing end to end across brands, reels and visual stories. Open to freelance work.</div></div>
     </div>
   </div>
@@ -409,7 +426,7 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
           <label for="msg-subject">SUBJECT</label>
           <select id="msg-subject" name="subject" required>
             <option value="" disabled selected>Select a subject</option>
-            <option value="Project - Video Editing">Project — Video Editing</option>
+            <option value="Project - Editing">Project — Editing</option>
             <option value="Project - Graphic Design">Project — Graphic Design</option>
             <option value="Project - Photography">Project — Photography / Visuals</option>
             <option value="Other">Other (Contact purpose)</option>
@@ -488,6 +505,48 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
   </div>
 
   <!-- GRAPHICS GRID — same style as Visuals page -->
+  <!-- NEW IMAGES: gd (1-23) first, then sk (1-15) merged right after, same grid -->
+  <div class="port-grid-new">
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(1).png" alt="Graphic design 1"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(2).png" alt="Graphic design 2"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(3).png" alt="Graphic design 3"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(4).png" alt="Graphic design 4"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(5).png" alt="Graphic design 5"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(6).png" alt="Graphic design 6"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(7).png" alt="Graphic design 7"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(8).png" alt="Graphic design 8"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(9).png" alt="Graphic design 9"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(10).png" alt="Graphic design 10"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(10).png" alt="Graphic design sk 10"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(18).png" alt="Graphic design 18"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(5).png" alt="Graphic design sk 5"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(11).png" alt="Graphic design sk 11"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(11).png" alt="Graphic design 11"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(3).png" alt="Graphic design sk 3"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(6).png" alt="Graphic design sk 6"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(19).png" alt="Graphic design 19"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(1).png" alt="Graphic design sk 1"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(15).png" alt="Graphic design 15"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(12).png" alt="Graphic design sk 12"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(20).png" alt="Graphic design 20"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(14).png" alt="Graphic design sk 14"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(13).png" alt="Graphic design 13"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(7).png" alt="Graphic design sk 7"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(12).png" alt="Graphic design 12"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(4).png" alt="Graphic design sk 4"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(23).png" alt="Graphic design 23"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(13).png" alt="Graphic design sk 13"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(17).png" alt="Graphic design 17"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(9).png" alt="Graphic design sk 9"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(14).png" alt="Graphic design 14"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(2).png" alt="Graphic design sk 2"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(16).png" alt="Graphic design 16"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(15).png" alt="Graphic design sk 15"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(21).png" alt="Graphic design 21"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/sk%20(8).png" alt="Graphic design sk 8"></div></div>
+    <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/gd%20(22).png" alt="Graphic design 22"></div></div>
+  </div>
+
   <div class="port-grid">
 
     <div class="pitem"><div class="pitem-inner"><img loading="lazy" decoding="async" src="IMAGEs/g1.png"></div></div>
@@ -597,7 +656,7 @@ function scrollToEdits(){
   window.scrollTo({top:top,behavior:'smooth'});
   return false;
 }
-// Home "Video Editor" button: open Visuals, then glide to the Edits & Reels section
+// Home "Editor" button: open Visuals, then glide to the Edits & Reels section
 function goToEdits(){
   go('portfolio');
   setTimeout(scrollToEdits,350);
