@@ -57,10 +57,6 @@ function pfTry(img){var i=+img.dataset.try;
         <h1 class="poster-title" aria-label="Visual Designer and Editor"><span>Visual Designer</span><span>&amp; Editor</span></h1>
       </div>
       <p class="hero-sub">I'm Shishir Tirth. I design brand visuals and cut cinematic edits — reels, vlogs and stories that look as good as they feel.</p>
-      <div class="hero-btns">
-        <a href="#" class="btn btn-color-1" onclick="return goToEdits()">Editor</a>
-        <a href="#" class="btn btn-outline" onclick="return go('graphics')">Graphic designing</a>
-      </div>
       <div class="scroll-hint">Scroll</div>
     </div>
     <div class="hero-stats-bar">
@@ -82,6 +78,23 @@ function pfTry(img){var i=+img.dataset.try;
         <h2 class="sec-title">Graphic <em>Design</em></h2>
         <p class="gdt-p">Posters, brand identities and social visuals &mdash; a peek at the latest work.</p>
         <span class="gdt-cta">View all designs <b>&rarr;</b></span>
+      </div>
+    </a>
+  </div>
+
+  <!-- EDITOR TEASER (reel preview -> opens Visuals, scrolls to Edits & Reels) -->
+  <div class="sec gdt-sec edt-sec">
+    <a href="#" class="gdt edt revel" onclick="return goToEdits()" aria-label="Open Editor reels">
+      <div class="gdt-flyers" aria-hidden="true">
+        <img src="IMAGEs/p46.jpg" alt="" loading="lazy">
+        <img src="IMAGEs/p47.jpg" alt="" loading="lazy">
+        <img src="IMAGEs/p48.jpg" alt="" loading="lazy">
+      </div>
+      <div class="gdt-text">
+        <div class="sec-label">Editor side</div>
+        <h2 class="sec-title">Editor</h2>
+        <p class="gdt-p">Reels, vlogs and cinematic cuts with colour grading &mdash; watch the latest edits.</p>
+        <span class="gdt-cta">Watch all edits <b>&rarr;</b></span>
       </div>
     </a>
   </div>

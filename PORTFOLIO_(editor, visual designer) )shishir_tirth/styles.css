@@ -3067,3 +3067,13 @@ nav,nav.scrolled{background:transparent !important;border-bottom:0 !important;bo
 .port-grid-new .pitem-inner img{aspect-ratio:4/5;height:auto;object-fit:cover;}
 
 .gdt-sec{padding-top:3rem;padding-bottom:2rem;}
+
+
+/* ===== Home: Editor teaser (white card, sits under the Graphic Design teaser) ===== */
+.edt-sec{padding-top:0;padding-bottom:3rem;}
+.gdt.edt{background:#fff;color:#111;border-color:#fff;}
+.gdt.edt:hover{border-color:var(--accent);}
+.gdt.edt .sec-title{color:#111;}
+.gdt.edt .sec-title em{color:#777;}
+.gdt.edt .gdt-p{color:#555;}
+.gdt.edt .gdt-flyers img{box-shadow:0 10px 28px rgba(0,0,0,.28);border-color:rgba(0,0,0,.12);}
