@@ -502,7 +502,7 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
       <button type="button" class="cat-card" data-cat="tt" aria-label="Open Fashion &amp; Lifestyle gallery">
         <img class="cat-img cat-img-a" src="IMAGEs/tt/tt%20(6).jpg" alt="" loading="lazy" decoding="async">
         <img class="cat-img cat-img-b" src="IMAGEs/tt/tt%20(9).png" alt="" loading="lazy" decoding="async">
-        <div class="cat-top"><span class="cat-pill">02</span><span class="cat-pill cat-count">33 designs</span></div>
+        <div class="cat-top"><span class="cat-pill">02</span><span class="cat-pill cat-count">45 designs</span></div>
         <div class="cat-bottom">
           <div class="cat-text">
             <h3 class="cat-title">Fashion &amp; Lifestyle</h3>
@@ -904,10 +904,10 @@ const f=()=>n.classList.toggle('scrolled',window.scrollY>40);window.addEventList
 /* ===== Graphics categories: popup gallery + image viewer ===== */
 (function(){
   function nums(a,b){var r=[];for(var i=a;i<=b;i++)r.push(i);return r;}
-  function mk(k,groups){var out=[];groups.forEach(function(g){g[1].forEach(function(n){out.push('IMAGEs/'+k+'/'+k+'%20('+n+').'+g[0]);});});return out;}
+  function mk(k,groups){var out=[];groups.forEach(function(g){g[1].forEach(function(n){out.push('IMAGEs/'+k+'/'+(g[2]||k)+'%20('+n+').'+g[0]);});});return out;}
   var CATS={
     ff:{title:'Food & Beverage',files:mk('ff',[['png',nums(1,13)]])},
-    tt:{title:'Fashion & Lifestyle',files:mk('tt',[['png',[14,15]],['jpg',[6]],['png',[1]],['jpg',[8,9,10,11,14]],['png',nums(2,13).concat(nums(16,22))],['jpg',[2,3,4,5,7]]])},
+    tt:{title:'Fashion & Lifestyle',files:mk('tt',[['png',[14]],['jpg',[2],'ttt'],['jpg',[6]],['png',[1]],['jpg',[8]],['jpg',[11],'ttt'],['jpg',[10,11,3]],['png',[2,3,4]],['jpg',[1],'ttt'],['png',[15]],['jpg',nums(3,10),'ttt'],['jpg',[9]],['jpg',[12],'ttt'],['png',nums(5,13).concat(nums(16,22))],['jpg',[2,14,4,5,7]]])},
     tk:{title:'Travel & Tourism',files:mk('tk',[['png',[1,9,10,11,12,13,14,15]],['jpg',[1,2,3]]])},
     sk:{title:'Beauty & Wellness',files:mk('sk',[['png',nums(1,8)]])},
     ac:{title:'Art & Culture',files:mk('ac',[['png',nums(1,5)],['jpg',nums(1,6)],['jpeg',[1]]])}

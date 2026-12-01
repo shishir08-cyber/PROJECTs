@@ -385,3 +385,18 @@
   .gfx-cats { gap: 24px; padding: 30px; margin-bottom: 30px; border-radius: 30px; }
   .cat-card { height: 480px; }
 }
+
+/* ===== Mobile nav: "MENU" label under the three lines ===== */
+.hamburger { align-items: center; }
+.hamburger::after {
+  content: "MENU";
+  display: block;
+  margin-top: 3px;
+  font-family: 'Syne', sans-serif;
+  font-size: .5rem;
+  font-weight: 600;
+  letter-spacing: .2em;
+  line-height: 1;
+  color: rgba(255,255,255,.75);
+  text-indent: .2em; /* keeps the spaced letters visually centred under the lines */
+}
