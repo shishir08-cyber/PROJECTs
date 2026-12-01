@@ -333,3 +333,55 @@
 @media screen and (max-width: 600px) {
   .edt-sec { padding: 0 1rem 2rem; }
 }
+
+/* ===== Graphics category cards + popup gallery: responsive ===== */
+@media screen and (max-width: 1360px) {
+  .gfx-cats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cat-card { grid-column: span 2; height: 400px; }
+  .cat-card:nth-child(n+4) { grid-column: span 3; }
+}
+
+@media screen and (max-width: 768px) {
+  .gfx-cats { padding: 12px; gap: 12px; }
+  .cat-card { height: 340px; border-radius: 20px; }
+  .cat-title { font-size: 1.15rem; }
+  .gm-head { padding-left: 1.1rem; padding-right: 1.1rem; }
+  .gm-body { padding: 1rem 1rem 3rem; }
+  .gm-grid, .gm-col { gap: 10px; }
+  .gm-item { border-radius: 12px; }
+  .gm-count { display: none; }
+}
+
+@media screen and (max-width: 600px) {
+  .gfx-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cat-card, .cat-card:nth-child(n+4) { grid-column: span 1; height: 250px; border-radius: 18px; }
+  .cat-card:nth-child(5) { grid-column: span 2; height: 220px; }
+  .cat-top { top: 10px; left: 10px; right: 10px; }
+  .cat-pill { font-size: .5rem; padding: .35rem .6rem; letter-spacing: .1em; }
+  .cat-count { display: none; }
+  .cat-bottom { padding: 14px 12px; }
+  .cat-title { font-size: .95rem; margin-bottom: .25rem; }
+  .cat-sub { display: none; }
+  .cat-arrow { width: 34px; height: 34px; font-size: .85rem; }
+  .gv-img { max-width: 96vw; max-height: 80vh; }
+  .gv-prev { left: .6rem; } .gv-next { right: .6rem; }
+  .gv-btn { width: 40px; height: 40px; }
+}
+
+/* ===== Graphics page (mobile): shrink the tall hero so the category cards come up sooner ===== */
+@media screen and (max-width: 768px) {
+  #page-graphics .gfx-hero { height: auto; min-height: 0; }
+  #page-graphics .gfx-hero-content { padding: 2.5rem 1.5rem 2rem; }
+  #page-graphics .gfx-eyebrow { margin-bottom: 1rem; }
+  #page-graphics .gfx-h1 { font-size: clamp(3.2rem, 15vw, 4.5rem); margin-bottom: 1rem; }
+  #page-graphics .gfx-scroll-label { display: none; }
+  #page-graphics .gfx-intro-row { padding: 1.1rem 1.5rem; }
+  #page-graphics .gfx-featured { margin-top: 1.2rem; }
+  .gfx-cats { border-radius: 20px; }
+}
+
+/* ===== Graphics category cards: more breathing room on desktop only ===== */
+@media screen and (min-width: 1361px) {
+  .gfx-cats { gap: 24px; padding: 30px; margin-bottom: 30px; border-radius: 30px; }
+  .cat-card { height: 480px; }
+}

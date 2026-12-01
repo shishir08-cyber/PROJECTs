@@ -485,15 +485,69 @@ Whether it's a logo, a launch reel or a full set of social content, I bring desi
 
   <!-- FEATURED BIG CARD -->
   <div class="gfx-featured revel">
-    <div class="gfx-featured-img">
-      <img loading="lazy" decoding="async" src="IMAGEs/gg.jpg" alt="Graphic Design Featured"/>
-      <div class="gfx-featured-overlay">
-        <span class="gfx-tag">Featured Work</span>
-        <h2 class="gfx-feat-title">Brand Visual Identity</h2>
-        <p class="gfx-feat-desc">Crafting cohesive visual languages for brands that want to stand out.</p>
-      </div>
+    <!-- CATEGORY CARDS (replaces the old "Brand Visual Identity" featured image) -->
+    <div class="gfx-cats">
+      <button type="button" class="cat-card" data-cat="ff" aria-label="Open Food &amp; Beverage gallery">
+        <img class="cat-img cat-img-a" src="IMAGEs/ff/ff%20(7).png" alt="" loading="lazy" decoding="async">
+        <img class="cat-img cat-img-b" src="IMAGEs/ff/ff%20(6).png" alt="" loading="lazy" decoding="async">
+        <div class="cat-top"><span class="cat-pill">01</span><span class="cat-pill cat-count">13 designs</span></div>
+        <div class="cat-bottom">
+          <div class="cat-text">
+            <h3 class="cat-title">Food &amp; Beverage</h3>
+            <p class="cat-sub">Menus · Offers · Social posts</p>
+          </div>
+          <span class="cat-arrow" aria-hidden="true">↗</span>
+        </div>
+      </button>
+      <button type="button" class="cat-card" data-cat="tt" aria-label="Open Fashion &amp; Lifestyle gallery">
+        <img class="cat-img cat-img-a" src="IMAGEs/tt/tt%20(6).jpg" alt="" loading="lazy" decoding="async">
+        <img class="cat-img cat-img-b" src="IMAGEs/tt/tt%20(9).png" alt="" loading="lazy" decoding="async">
+        <div class="cat-top"><span class="cat-pill">02</span><span class="cat-pill cat-count">33 designs</span></div>
+        <div class="cat-bottom">
+          <div class="cat-text">
+            <h3 class="cat-title">Fashion &amp; Lifestyle</h3>
+            <p class="cat-sub">Apparel · Sales · Editorial</p>
+          </div>
+          <span class="cat-arrow" aria-hidden="true">↗</span>
+        </div>
+      </button>
+      <button type="button" class="cat-card" data-cat="tk" aria-label="Open Travel &amp; Tourism gallery">
+        <img class="cat-img cat-img-a" src="IMAGEs/tk/tk%20(1).jpg" alt="" loading="lazy" decoding="async">
+        <img class="cat-img cat-img-b" src="IMAGEs/tk/tk%20(13).png" alt="" loading="lazy" decoding="async">
+        <div class="cat-top"><span class="cat-pill">03</span><span class="cat-pill cat-count">11 designs</span></div>
+        <div class="cat-bottom">
+          <div class="cat-text">
+            <h3 class="cat-title">Travel &amp; Tourism</h3>
+            <p class="cat-sub">Destinations · Travel posts</p>
+          </div>
+          <span class="cat-arrow" aria-hidden="true">↗</span>
+        </div>
+      </button>
+      <button type="button" class="cat-card" data-cat="sk" aria-label="Open Beauty &amp; Wellness gallery">
+        <img class="cat-img cat-img-a" src="IMAGEs/sk/sk%20(8).png" alt="" loading="lazy" decoding="async">
+        <img class="cat-img cat-img-b" src="IMAGEs/sk/sk%20(2).png" alt="" loading="lazy" decoding="async">
+        <div class="cat-top"><span class="cat-pill">04</span><span class="cat-pill cat-count">8 designs</span></div>
+        <div class="cat-bottom">
+          <div class="cat-text">
+            <h3 class="cat-title">Beauty &amp; Wellness</h3>
+            <p class="cat-sub">Skincare · Beauty · Self-care</p>
+          </div>
+          <span class="cat-arrow" aria-hidden="true">↗</span>
+        </div>
+      </button>
+      <button type="button" class="cat-card" data-cat="ac" aria-label="Open Art &amp; Culture gallery">
+        <img class="cat-img cat-img-a" src="IMAGEs/ac/ac%20(4).png" alt="" loading="lazy" decoding="async">
+        <img class="cat-img cat-img-b" src="IMAGEs/ac/ac%20(2).png" alt="" loading="lazy" decoding="async">
+        <div class="cat-top"><span class="cat-pill">05</span><span class="cat-pill cat-count">12 designs</span></div>
+        <div class="cat-bottom">
+          <div class="cat-text">
+            <h3 class="cat-title">Art &amp; Culture</h3>
+            <p class="cat-sub">Art · Events · Cinema</p>
+          </div>
+          <span class="cat-arrow" aria-hidden="true">↗</span>
+        </div>
+      </button>
     </div>
-
 
   <!-- GALLERY LABEL -->
   <div class="gfx-section-label revel">
@@ -845,6 +899,100 @@ const f=()=>n.classList.toggle('scrolled',window.scrollY>40);window.addEventList
   tag();frame();
 })();
 
+</script>
+<script>
+/* ===== Graphics categories: popup gallery + image viewer ===== */
+(function(){
+  function nums(a,b){var r=[];for(var i=a;i<=b;i++)r.push(i);return r;}
+  function mk(k,groups){var out=[];groups.forEach(function(g){g[1].forEach(function(n){out.push('IMAGEs/'+k+'/'+k+'%20('+n+').'+g[0]);});});return out;}
+  var CATS={
+    ff:{title:'Food & Beverage',files:mk('ff',[['png',nums(1,13)]])},
+    tt:{title:'Fashion & Lifestyle',files:mk('tt',[['png',[14,15]],['jpg',[6]],['png',[1]],['jpg',[8,9,10,11,14]],['png',nums(2,13).concat(nums(16,22))],['jpg',[2,3,4,5,7]]])},
+    tk:{title:'Travel & Tourism',files:mk('tk',[['png',[1,9,10,11,12,13,14,15]],['jpg',[1,2,3]]])},
+    sk:{title:'Beauty & Wellness',files:mk('sk',[['png',nums(1,8)]])},
+    ac:{title:'Art & Culture',files:mk('ac',[['png',nums(1,5)],['jpg',nums(1,6)],['jpeg',[1]]])}
+  };
+
+  var cur=document.getElementById('cur');
+  function bigCursor(el){if(!cur)return;el.addEventListener('mouseenter',function(){cur.classList.add('big');});el.addEventListener('mouseleave',function(){cur.classList.remove('big');});}
+
+  /* build popup + viewer once */
+  var gm=document.createElement('div');gm.className='gm';gm.setAttribute('role','dialog');gm.setAttribute('aria-modal','true');gm.setAttribute('aria-label','Gallery');
+  gm.innerHTML='<div class="gm-head"><div><div class="gm-eyebrow">Gallery</div><h3 class="gm-title"></h3></div><div class="gm-right"><span class="gm-count"></span><button type="button" class="gm-close" aria-label="Close gallery">✕</button></div></div><div class="gm-body"><div class="gm-grid"></div></div>';
+  var gv=document.createElement('div');gv.className='gv';gv.setAttribute('role','dialog');gv.setAttribute('aria-modal','true');
+  gv.innerHTML='<button type="button" class="gv-btn gv-close" aria-label="Close image">✕</button><button type="button" class="gv-btn gv-prev" aria-label="Previous image">←</button><img class="gv-img" alt=""><button type="button" class="gv-btn gv-next" aria-label="Next image">→</button><div class="gv-count"></div>';
+  document.body.appendChild(gm);document.body.appendChild(gv);
+
+  var grid=gm.querySelector('.gm-grid'),gmBody=gm.querySelector('.gm-body'),gmTitle=gm.querySelector('.gm-title'),gmCount=gm.querySelector('.gm-count');
+  var gvImg=gv.querySelector('.gv-img'),gvCount=gv.querySelector('.gv-count');
+  var list=[],idx=0,lastCard=null,items=[],colN=0;
+  function cols(){var w=window.innerWidth;return w<=768?2:(w<=1360?3:4);}
+  function layout(){
+    colN=cols();grid.innerHTML='';
+    var cs=[];for(var i=0;i<colN;i++){var c=document.createElement('div');c.className='gm-col';grid.appendChild(c);cs.push(c);}
+    items.forEach(function(it,i){cs[i%colN].appendChild(it);});
+  }
+  window.addEventListener('resize',function(){if(gm.classList.contains('open')&&cols()!==colN)layout();});
+
+  gm.querySelectorAll('button').forEach(bigCursor);gv.querySelectorAll('button').forEach(bigCursor);
+
+  function openGallery(key,card){
+    var c=CATS[key];if(!c)return;
+    list=c.files;lastCard=card||null;
+    gmTitle.textContent=c.title;gmCount.textContent=list.length+' designs';
+    items=[];
+    list.forEach(function(src,i){
+      var b=document.createElement('button');b.type='button';b.className='gm-item';b.setAttribute('aria-label','View image '+(i+1));
+      var im=document.createElement('img');im.src=src;im.alt=c.title+' design '+(i+1);im.loading=i<8?'eager':'lazy';im.decoding='async';
+      b.appendChild(im);b.addEventListener('click',function(){openViewer(i);});bigCursor(b);items.push(b);
+    });
+    layout();
+    gmBody.scrollTop=0;
+    gm.classList.add('open');document.body.style.overflow='hidden';
+    requestAnimationFrame(function(){gm.classList.add('show');});
+    gm.querySelector('.gm-close').focus({preventScroll:true});
+  }
+  function closeGallery(){
+    gm.classList.remove('show');
+    setTimeout(function(){gm.classList.remove('open');grid.innerHTML='';items=[];},300);
+    document.body.style.overflow='';
+    if(lastCard)lastCard.focus({preventScroll:true});
+  }
+  function show(i){
+    idx=(i+list.length)%list.length;
+    gvImg.classList.remove('in');
+    gvImg.src=list[idx];
+    gvImg.onload=function(){gvImg.classList.add('in');};
+    gvCount.textContent=(idx+1)+' / '+list.length;
+  }
+  function openViewer(i){show(i);gv.classList.add('open');requestAnimationFrame(function(){gv.classList.add('show');});}
+  function closeViewer(){gv.classList.remove('show');setTimeout(function(){gv.classList.remove('open');gvImg.removeAttribute('src');},250);}
+
+  document.querySelectorAll('.cat-card').forEach(function(card){
+    var k=card.getAttribute('data-cat');
+    if(CATS[k]){var n=card.querySelector('.cat-count');if(n)n.textContent=CATS[k].files.length+' designs';}
+    card.addEventListener('click',function(){openGallery(k,card);});
+  });
+
+  gm.querySelector('.gm-close').addEventListener('click',closeGallery);
+  gv.querySelector('.gv-close').addEventListener('click',closeViewer);
+  gv.querySelector('.gv-prev').addEventListener('click',function(){show(idx-1);});
+  gv.querySelector('.gv-next').addEventListener('click',function(){show(idx+1);});
+  gv.addEventListener('click',function(e){if(e.target===gv)closeViewer();});
+  gm.addEventListener('click',function(e){if(e.target===gm||e.target===gmBody)closeGallery();});
+
+  document.addEventListener('keydown',function(e){
+    if(gv.classList.contains('open')){
+      if(e.key==='Escape')closeViewer();
+      else if(e.key==='ArrowLeft')show(idx-1);
+      else if(e.key==='ArrowRight')show(idx+1);
+    }else if(gm.classList.contains('open')&&e.key==='Escape')closeGallery();
+  });
+
+  var tx=0;
+  gv.addEventListener('touchstart',function(e){tx=e.changedTouches[0].clientX;},{passive:true});
+  gv.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(idx+(d<0?1:-1));},{passive:true});
+})();
 </script>
 </body>
 </html>
